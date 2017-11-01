@@ -1,4 +1,4 @@
-🤓 - Como preparo o README?
+🤓 - Como eu preparo o README?
 
 Independentemente de ser seu próprio código ou estar seguindo o nosso desafio abaixo, escreva seu README como se fosse para um serviço de produção. Inclua os seguintes itens:
 
