@@ -6,4 +6,4 @@ Proponha formas mais eficazes e inteligentes de encontrar informações de valor
 - Crie um arquivo Markdown com as suas ideias e adicione ao repositório
 - Adicione seu currículo com seus dados de contato ao repositório
 - Adicione algum código que ajude a entender como tem trabalhado com Big Data e ML
-- Commit tudo e abra um [pull request](https://github.com/btscp/developer-challenge/pulls)
+- Commit em tudo e abra um [pull request](https://github.com/btscp/developer-challenge/pulls)
