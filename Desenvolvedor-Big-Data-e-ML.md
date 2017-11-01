@@ -1,4 +1,6 @@
-## Se a sua área é Big Data e Inteligência Artificial, seu desafio é entender os problemas que envolvem nosso buscador de telefones, o FoneFinder, e propor formas mais eficazes e inteligentes de encontrar informações de valor em cada página acessada.
+## Se a sua área é Big Data e Inteligência Artificial, seu desafio é entender os problemas que envolvem nosso buscador de telefones, o FoneFinder.
+
+Proponha formas mais eficazes e inteligentes de encontrar informações de valor em cada página acessada.
 
 - Quais outras informações podemos encontrar no acesso a uma URL? Nos surpreenda.
 - Envie-nos seu currículo e dados de contato por meio de um [pull request](https://github.com/btscp/developer-challenge/pulls)
