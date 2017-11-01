@@ -12,6 +12,5 @@
 - Sua aplicação deverá consultar seu arquivo JSON e responder com os telefones encontrados, simulando a consulta a uma API
 - Faça bom uso das tags HTML5 e CSS3
 - Sinta-se a vontade para tornar seu projeto responsivo
-- Se a sua área é o Frontend, pode pular para [Entendi! Alguma dica?](#--entendi-alguma-dica)
 
 É isso! Capricha =]
