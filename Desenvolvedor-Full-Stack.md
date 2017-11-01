@@ -4,5 +4,5 @@ Você irá criar um _client_ (SPA) e uma API REST. O _client_ enviará a solicit
 
 - Adivinhão! Sim... basta juntar Frontend e Backend
 - [Veja aqui as instruções para o Frontend](https://github.com/btscp/developer-challenge/wiki/Desenvolvedor-Frontend)
-- [E aqui para o Backend](https://github.com/btscp/developer-challenge/wiki/Desenvolvedor-Backend)
+- [Veja aqui as instruções para o Backend](https://github.com/btscp/developer-challenge/wiki/Desenvolvedor-Backend)
 
