@@ -1,6 +1,6 @@
 
 
-## Se a sua área é o Frontend, seu desafio é criar uma tela que simule o resultado do nosso buscador de telefones, o FoneFinder.
+## Se a sua área é o Frontend, o desafio será criar uma tela que simule o resultado do nosso buscador de telefones, o FoneFinder.
 
 
 - HTML5/CSS3/JS e boas noções de design.
