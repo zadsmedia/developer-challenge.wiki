@@ -4,7 +4,7 @@
 
 
 - HTML5/CSS3/JS e boas noções de design.
-- Você deverá utilizar 1 das seguintes tecnologias: [React](https://github.com/facebook/react), [Vue.js](https://github.com/vuejs/vue), [Angular2+](https://github.com/angular/angular)
+- Você deverá utilizar [React](https://github.com/facebook/react) (ou [Vue.js](https://github.com/vuejs/vue), [Angular2+](https://github.com/angular/angular))
 - As fontes utilizadas são: Source Sans Pro e Source Code Pro
 - A pasta "layout" possui uma imagem de referência para o resultado e a logomarca já exportada para caso precise
 - Use as cores definidas no arquivo cores.png ou tenha um bom motivo para não usa-las
