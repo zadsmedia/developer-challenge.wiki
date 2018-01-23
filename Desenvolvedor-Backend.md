@@ -1,4 +1,4 @@
-## Se a sua área é o Backend, o desafio será criar uma API para o nosso buscador de telefones. 
+## Se a sua área é o Backend, o desafio será criar uma API REST para o nosso buscador de telefones, o PhoneFinder. 
 
 - Crie um projeto de API REST com Node.js
 - Exponha um serviço de consulta que receba uma URL e retorne com os telefones encontrados na página de destino ou nas páginas subsequentes do mesmo domínio.
